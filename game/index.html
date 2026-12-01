@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a tiny gardening game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>🌻 Sunpatch Garden <small>grow · water · harvest</small></h1>
+    <div id="coins">🪙 40 coins</div>
+    <div id="goal">Goal: 300 coins before Winter ends</div>
+    <div id="calendar" aria-label="Season calendar"></div>
+    <div id="weather" aria-label="Weather"></div>
+  </header>
+  <main>
+    <aside id="leftPanel">
+      <h2>🌱 Seed Inventory</h2>
+      <div id="seedList"></div>
+      <h2>🧺 Harvest Inventory</h2>
+      <div id="harvestList"></div>
+      <p id="harvestNote">Ripe crops glow gold. Harvest them, then sell for coins.</p>
+    </aside>
+    <div id="gardenWrap">
+      <div id="stage">
+        <canvas id="garden" width="660" height="498"></canvas>
+      </div>
+      <div id="toolbar">
+        <button class="tool-btn" id="toolSeed" data-tool="seed">🌱 Plant Seeds</button>
+        <button class="tool-btn" id="toolWater" data-tool="water">🚿 Watering Can</button>
+        <button class="tool-btn" id="toolHarvest" data-tool="harvest">🧺 Harvest</button>
+        <span id="canGauge">💧 Can: 6/6</span>
+        <button id="wellBtn">⛲ Refill Can</button>
+        <button id="endDayBtn">🌙 End Day</button>
+        <button id="sellBtn">💰 Sell Harvest</button>
+        <button id="soundBtn">🔊 Sound: on</button>
+      </div>
+      <div id="message">Welcome to Sunpatch Garden!</div>
+      <div id="help">
+        How to play: pick a seed (click it, or press 1), click an empty bed to plant.
+        Press 2 and click a bed to water it — watered crops grow overnight.
+        Press 3 and click a glowing crop to harvest. Rain waters everything; heatwaves dry beds fast.
+        Each season has a star crop that yields +1. Keyboard: arrows move, Space applies, N ends the day, R refills the can.
+      </div>
+    </div>
+  </main>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
